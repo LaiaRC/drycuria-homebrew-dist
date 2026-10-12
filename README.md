@@ -25,6 +25,7 @@ Game Settings → Manage Modules → Drycuria Homebrew
 ## Features
 
 - **Slow Healing**: Long rests restore HP by spending Hit Dice instead of healing to full.
+- **Sharpshooter Feat Support**: Show a toggle in ranged weapon attack rolls for characters with the Sharpshooter feat to enable/disable the (-5 attack, +10 damage).
 
 ## Requirements
 
